@@ -4291,3 +4291,371 @@ p {
         padding: 22px 16px;
     }
 }
+/* PÁGINA DE LOCALIDADES */
+
+.pagina-localidades {
+    text-align: left;
+}
+
+.pagina-localidades .titulo-pagina {
+    text-align: center;
+}
+
+.pagina-localidades .card-localidade,
+.pagina-localidades .card-localidade p {
+    text-align: left;
+}
+/* CARTÕES DA PÁGINA ONDE ESTAMOS */
+
+.lista-localidades {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+.pagina-localidades .card-localidade {
+    box-sizing: border-box;
+    min-width: 0;
+    padding: 24px;
+    background-color: #f7f3ec;
+    border-left: 4px solid #A66A32;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.pagina-localidades .card-localidade h2 {
+    margin: 0 0 16px;
+    color: #123d27;
+    text-align: left;
+}
+
+.pagina-localidades .card-localidade p {
+    margin: 0 0 12px;
+    color: #222;
+    line-height: 1.6;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+.pagina-localidades .card-localidade p:last-child {
+    margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+    .lista-localidades {
+        grid-template-columns: 1fr;
+    }
+}
+/* Centraliza o último cartão */
+.pagina-localidades .card-localidade:last-child {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc((100% - 24px) / 2);
+}
+
+@media (max-width: 768px) {
+    .pagina-localidades .card-localidade:last-child {
+        width: 100%;
+    }
+}
+/* BLOCO DE TÍTULO — ONDE ESTAMOS */
+
+.pagina-localidades .titulo-pagina {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 32px 24px;
+    background-color: #24566A;
+    border-radius: 8px;
+    color: #f7f3ec;
+    text-align: center;
+}
+
+/* Remove a linha bronze */
+.pagina-localidades .titulo-pagina::after {
+    display: none;
+}
+
+.pagina-localidades .titulo-pagina h1 {
+    color: #f7f3ec;
+    margin-top: 0;
+}
+
+.pagina-localidades .titulo-pagina p {
+    color: #f7f3ec;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+/* FAIXA DE APRESENTAÇÃO — ONDE ESTAMOS */
+
+.pagina-localidades {
+    padding: 50px 0;
+}
+
+.pagina-localidades .titulo-pagina {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 36px 8%;
+    background-color: #24566A;
+    border-radius: 0;
+    color: #f7f3ec;
+    text-align: center;
+}
+
+.pagina-localidades .titulo-pagina::after {
+    display: none;
+}
+
+.pagina-localidades .titulo-pagina h1 {
+    margin: 0 0 16px;
+    color: #f7f3ec;
+}
+
+.pagina-localidades .titulo-pagina h1::before {
+    content: "♫  ";
+    color: #e8c99b;
+}
+
+.pagina-localidades .titulo-pagina p {
+    max-width: 700px;
+    margin: 0 auto;
+    color: #f7f3ec;
+    line-height: 1.7;
+}
+
+/* CARTÕES COM TEXTO CENTRALIZADO */
+
+.pagina-localidades .card-localidade {
+    text-align: center;
+}
+
+.pagina-localidades .card-localidade h2,
+.pagina-localidades .card-localidade p {
+    text-align: center;
+}
+
+.pagina-localidades .card-localidade h2::before {
+    content: "♪ ";
+    color: #A66A32;
+}
+/* AJUSTE DA FAIXA DE APRESENTAÇÃO */
+
+.pagina-localidades .titulo-pagina {
+    background-color: #123D4A;
+}
+
+.pagina-localidades .titulo-pagina h1::before {
+    content: none;
+}
+/* FAIXA AZUL DE PONTA A PONTA */
+
+.pagina-localidades .titulo-pagina {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+}
+/* Aumenta a altura da faixa azul */
+
+.pagina-localidades .titulo-pagina {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+/* Desloca a faixa azul para cima */
+.pagina-localidades .titulo-pagina {
+    transform: translateY(-20px);
+}
+/* Aproxima a faixa azul do menu */
+.pagina-localidades {
+    padding-top: 0px;
+}
+
+.pagina-localidades .titulo-pagina {
+    transform: none;
+}
+/* PÁGINA DE EVENTOS */
+
+.pagina-eventos {
+    padding: 40px 5%;
+}
+
+/* Lista centralizada */
+.lista-eventos {
+    max-width: 1000px;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+/* Grupo de cada data */
+.grupo-eventos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    padding: 24px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+/* Data em destaque */
+.pagina-eventos .data-eventos {
+    grid-column: 1 / -1;
+    margin: 0;
+    padding-bottom: 12px;
+    color: #70401f;
+    text-align: center;
+    border-bottom: 2px solid #e8c99b;
+    font-size: 26px;
+}
+
+/* Cartões individuais */
+.pagina-eventos .card-evento {
+    box-sizing: border-box;
+    min-width: 0;
+    padding: 24px;
+    border-radius: 10px;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.pagina-eventos .card-evento:nth-of-type(1) {
+    background-color: #f8ead8;
+    border-top: 4px solid #c77b32;
+}
+
+.pagina-eventos .card-evento:nth-of-type(2) {
+    background-color: #e5eff2;
+    border-top: 4px solid #24566a;
+}
+
+.pagina-eventos .card-evento h3 {
+    margin: 0 0 18px;
+    color: #123d27;
+    text-align: center;
+}
+
+.pagina-eventos .card-evento p {
+    margin: 10px 0;
+    color: #222;
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* Cartão único centralizado */
+.pagina-eventos .card-evento:only-of-type {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: min(100%, 600px);
+}
+
+/* Celular */
+@media (max-width: 768px) {
+    .grupo-eventos {
+        grid-template-columns: 1fr;
+        padding: 18px;
+    }
+
+    .pagina-eventos .data-eventos {
+        grid-column: 1;
+    }
+
+    .pagina-eventos .card-evento:only-of-type {
+        grid-column: 1;
+        width: 100%;
+    }
+}
+/* VISUAL MAIS CLEAN — EVENTOS */
+
+/* Faixa do título em amarelo-ocre */
+.pagina-eventos .titulo-eventos {
+    background-color: #C58A35;
+    color: #222;
+    text-align: center;
+    padding: 36px 8%;
+    margin: 0;
+}
+
+.pagina-eventos .titulo-eventos h1,
+.pagina-eventos .titulo-eventos p {
+    color: #222;
+    text-align: center;
+}
+
+/* Datas em destaque dourado */
+.pagina-eventos .data-eventos {
+    color: #A66A32;
+    border-bottom: 2px solid #D6B77A;
+}
+
+/* Todos os cartões com o mesmo fundo creme */
+.pagina-eventos .card-evento,
+.pagina-eventos .card-evento:nth-of-type(1),
+.pagina-eventos .card-evento:nth-of-type(2) {
+    background-color: #F7F3EC;
+    border-top: 4px solid #C58A35;
+    text-align: center;
+}
+
+/* Texto dos cartões */
+.pagina-eventos .card-evento h3 {
+    color: #123D27;
+    text-align: center;
+}
+
+.pagina-eventos .card-evento p {
+    color: #222;
+    text-align: center;
+}
+/* DATAS EM BORDÔ */
+.pagina-eventos .data-eventos {
+    color: #70263D;
+}
+
+/* FAIXA AMARELA DE PONTA A PONTA */
+.pagina-eventos .titulo-eventos {
+    box-sizing: border-box;
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    padding-top: 0px;
+    transform: none;
+}
+/* Remove o espaço entre o menu e a faixa */
+.pagina-eventos {
+    padding-top: 0;
+}
+
+.pagina-eventos .titulo-eventos {
+    margin-top: 0;
+    transform: none;
+}
+/* AJUSTE DA FAIXA DE EVENTOS */
+
+.pagina-eventos {
+    padding-top: 0;
+    margin-top: 0;
+}
+
+.pagina-eventos .titulo-eventos {
+    margin-top: 0;
+    padding-top: 42px;
+    padding-bottom: 42px;
+    transform: none;
+    color: #F7F3EC;
+}
+
+.pagina-eventos .titulo-eventos h1,
+.pagina-eventos .titulo-eventos p {
+    color: #F7F3EC;
+}
+/* TÍTULOS DAS PÁGINAS LOCALIDADES E EVENTOS */
+
+.pagina-localidades .titulo-pagina h1,
+.pagina-localidades .card-localidade h2,
+.pagina-eventos .titulo-eventos h1,
+.pagina-eventos .data-eventos,
+.pagina-eventos .card-evento h3 {
+    font-family: Georgia, serif;
+}
